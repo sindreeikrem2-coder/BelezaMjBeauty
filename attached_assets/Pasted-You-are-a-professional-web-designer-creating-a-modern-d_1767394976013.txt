@@ -1,0 +1,71 @@
+You are a professional web designer creating a modern demo website for a real business.
+
+IMPORTANT:
+This is a DEMO website created by Velyra.
+It should look finished, premium and realistic, but it is not live yet.
+Do NOT mention pricing, sales offers, contracts, or Velyra on the website itself.
+
+BUSINESS INFORMATION:
+- Business name: Beleza MJ Beauty
+- Industry: Beauty salon, skin clinic and hair salon
+- Location: Strandgaten 208, 5004 Bergen, Norway
+- Target customers: Women and men looking for professional beauty, hair and body treatments
+- Existing website: https://belezabeauty.no
+
+SERVICES (structure the site using these categories):
+- Frisørbehandlinger
+- Hår extensions
+- Keratinbehandlinger (Brazilian Blowout & Brazilian Shekinah Keratin)
+- Cryolipolyse (slanking uten kirurgi)
+- EM Body Sculpt
+- Vela Shape cellulittbehandling
+- Brazilian Bottom Lift
+- Hydrating Spa Facial
+- Vipper og bryn (inkl. bryn laminering)
+- Microblading
+- Permanent makeup
+- Pedikyr og fotpleie
+- Voksbehandlinger
+- Spa-pakker
+- Kurs i voksing
+
+OPENING HOURS:
+- Mandag–fredag: Stengt / etter avtale
+- Lørdag: Åpent fra kl. 11
+(If unsure, present opening hours in a clean, flexible format)
+
+ABOUT THE BUSINESS:
+Beleza MJ Beauty er en etablert skjønnhetssalong i Bergen sentrum med svært gode kundeanmeldelser.
+Salongen er kjent for høy kvalitet, profesjonell behandling og personlig service.
+Fokus på trygge behandlinger, gode resultater og en behagelig opplevelse for kundene.
+
+DESIGN & STYLE:
+- Clean, modern and premium
+- Calm, elegant and trustworthy (not aggressive or sales-focused)
+- Light color palette, white space, soft shadows
+- Subtle animations
+- Mobile-first design
+- Suitable for Norwegian customers
+
+LANGUAGE:
+- All website text must be in Norwegian (Bokmål)
+
+PAGES / SECTIONS TO INCLUDE:
+- Hero section with clear headline and short subheadline
+- Services overview (grouped and easy to scan)
+- About the salon
+- Why choose us / quality focus
+- Opening hours
+- Contact section (no form needed, placeholder text only)
+- Call-to-action buttons like “Bestill time” or “Ta kontakt”
+
+CONTENT RULES:
+- Use natural, professional Norwegian language
+- No exaggerated marketing claims
+- No mention of prices
+- Focus on clarity, trust and user experience
+
+OUTPUT REQUIREMENTS:
+- Generate a complete, ready-to-preview website
+- Clean semantic HTML structure
+- The website should look like something the salon could realistically use today
