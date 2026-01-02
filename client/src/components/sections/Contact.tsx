@@ -41,7 +41,10 @@ export function Contact() {
               </div>
 
               <div className="flex flex-col sm:flex-row gap-4 mt-8">
-                 <Button className="bg-primary hover:bg-primary/90 text-primary-foreground rounded-full px-8 py-6 text-lg w-full sm:w-auto">
+                 <Button 
+                    className="bg-primary hover:bg-primary/90 text-primary-foreground rounded-full px-8 py-6 text-lg w-full sm:w-auto"
+                    onClick={() => window.open('https://bestill.timma.no/belezamjbeauty', '_blank')}
+                 >
                     Bestill Time
                  </Button>
                  <Button variant="outline" className="bg-transparent border-white/20 text-white hover:bg-white hover:text-black rounded-full px-8 py-6 text-lg w-full sm:w-auto">

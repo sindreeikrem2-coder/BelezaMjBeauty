@@ -52,6 +52,7 @@ export function Navbar() {
           <Button 
             className="bg-primary hover:bg-primary/90 text-primary-foreground font-semibold rounded-full px-6"
             size="sm"
+            onClick={() => window.open('https://bestill.timma.no/belezamjbeauty', '_blank')}
           >
             Bestill time
           </Button>
@@ -85,7 +86,12 @@ export function Navbar() {
                 {link.name}
               </a>
             ))}
-            <Button className="w-full rounded-full">Bestill time</Button>
+            <Button 
+              className="w-full rounded-full"
+              onClick={() => window.open('https://bestill.timma.no/belezamjbeauty', '_blank')}
+            >
+              Bestill time
+            </Button>
           </motion.div>
         )}
       </AnimatePresence>
